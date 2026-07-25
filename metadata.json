@@ -1,0 +1,6 @@
+{
+  "name": "사회과 교육과정 연계 현장체험학습 추천",
+  "description": "2022 개정 사회과 교육과정 성취기준과 도 단위 권역별(서울, 경기, 경남, 경북, 충남, 충북, 강원도, 전남, 전북, 제주도) 맞춤형 현장체험학습 장소 리스트 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
